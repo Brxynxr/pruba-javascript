@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@test.com",
+      "password": "A123456",
+      "role": "admin",
+      "name": "Administrador"
+    },
+    {
+      "id": "2",
+      "email": "user@test.com",
+      "password": "A123456",
+      "role": "user",
+      "name": "Usuario"
+    },
+    {
+      "id": "3",
+      "email": "user2@test.com",
+      "password": "A123456",
+      "role": "user",
+      "name": "Usuario 2"
+    }
+  ],
+  "bookings": [],
+  "spaces": [
+    {
+      "id": "sp-1",
+      "name": "Sala A"
+    },
+    {
+      "id": "sp-2",
+      "name": "Sala B"
+    },
+    {
+      "id": "sp-3",
+      "name": "Oficina 101"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
